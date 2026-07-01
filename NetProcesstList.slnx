@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ClassLibraryMyCommand/ClassLibraryMyCommand.csproj" />
+  <Project Path="ClassLibraryMyProcess/ClassLibraryMyProcess.csproj" />
+  <Project Path="ClassLibrarySerialization/ClassLibrarySerialization.csproj" />
+  <Project Path="NetProjectList/ClientApp.csproj" />
+  <Project Path="ServerApp/ServerApp.csproj" />
+</Solution>
